@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nataliia 👋</h1>
+<h1 align="center">Hi, I'm Nataliia Karlinska👋</h1>
 <h3 align="center">Junior / Trainee Data Analyst · Business Management graduate · Częstochowa, Poland (open to remote)</h3>
 
 <p align="center">
